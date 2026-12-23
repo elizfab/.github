@@ -10,14 +10,14 @@
 
 </div>
 
-Esta organização reúne os **projetos do meu portfólio**: aplicações reais, com código aberto, documentação,
-testes, CI e deploy. Cada repositório tem um `README` com contexto, decisões técnicas e como executar.
+Sou desenvolvedora frontend, com Angular e TypeScript no dia a dia, e meu objetivo é ser especialista em frontend.
+Esta organização reúne os **projetos do meu portfólio**. Alguns já têm o código aberto; os outros abro conforme ficam prontos.
 
 ---
 
 ## ⭐ Em destaque: portfólio em Micro Frontends
 
-[**mfe-elizabetefabri-portfolio**](https://github.com/elizfab/mfe-elizabetefabri-portfolio): o portfólio
+**mfe-elizabetefabri-portfolio** (repositório privado por enquanto): o portfólio
 construído como **monorepo Nx** com **Angular 22** e **Module Federation**. Um app host carrega em tempo de execução
 micro frontends que são publicados de forma independente.
 
@@ -36,12 +36,14 @@ micro frontends que são publicados de forma independente.
 
 | Projeto | O que é | Stack | Links |
 | --- | --- | --- | --- |
-| 🧩 **MFE Portfólio** | Portfólio em micro frontends: host + remotes carregados em runtime | Angular 22 · Nx · Module Federation · Vitest | [Repo](https://github.com/elizfab/mfe-elizabetefabri-portfolio) |
+| 🧩 **MFE Portfólio** | Portfólio em micro frontends: host + remotes carregados em runtime | Angular 22 · Nx · Module Federation · Vitest | Privado por enquanto |
 | 🩺 **Carteira de Saúde** | Carteira de vacinação e histórico de saúde com múltiplos perfis e impressão A4 | Angular · NgRx · ng-zorro-antd | [Demo](https://carterinha-vacinacao.vercel.app) · [Repo](https://github.com/elizfab/carteira-saude) |
 | 💊 **Dose Certa** | Controle de medicação, exames e medidas de saúde, com lembretes por período do dia | Angular · PrimeNG · NgRx · Go · MongoDB | [Demo](https://dosescerta.vercel.app) · [Repo](https://github.com/elizfab/dosecerta) |
-| 📓 **PDI** | Apresentação pública do Plano de Desenvolvimento Individual, com tema claro/escuro | Angular · Puppeteer | [Demo](https://pdi.elizabetesousafabri.com.br) · [Repo](https://github.com/elizfab/pdi) |
+| 📓 **PDI** | Meu plano de desenvolvimento em um site: trajetória, entregas, projetos e as metas de 2027. A API e o banco estão em construção | Angular 21 · TypeScript · NestJS · PostgreSQL · Prisma · GitHub Actions | [Demo](https://pdi.elizabetesousafabri.com.br) · Privado por enquanto |
+| 🔐 **Admin** | Portal administrativo pessoal, com login, gestão de projetos e controle financeiro | Next.js 16 · React 19 · Prisma · PostgreSQL · Better Auth · Playwright | [Demo](https://admin-elizabetefabri.vercel.app) · [Repo](https://github.com/elizfab/admin) |
+| 📘 **Dev Portal** | Caderno de estudos de frontend, backend e cloud, organizado por tema | Documentação | [Demo](https://elizfab.github.io/portal-dev/) · [Repo](https://github.com/elizfab/portal-dev) |
 | 📚 **Caderno Inteligente** | Painel de estudos, projetos, quiz e culinária, com login e dashboard de progresso | Angular · PrimeNG · NgRx · Chart.js · Go · MongoDB | [Repo](https://github.com/elizfab/caderno-inteligente) |
-| 🛒 **Suplementos Store** | E-commerce com vitrine, carrinho, favoritos e checkout, integrado a API própria | Angular · NgRx · PrimeNG · Go · MongoDB · Docker | Repositório privado |
+| 🛒 **Suplementos Store** | E-commerce com vitrine, carrinho, favoritos e checkout, integrado a API própria | Angular · NgRx · PrimeNG · Go · MongoDB · Docker | Privado por enquanto |
 
 ## 🛠️ Stack
 
@@ -50,7 +52,10 @@ micro frontends que são publicados de forma independente.
 ![Nx](https://img.shields.io/badge/Nx-143055?style=flat-square&logo=nx&logoColor=white)
 ![NgRx](https://img.shields.io/badge/NgRx-BA2BD2?style=flat-square&logo=ngrx&logoColor=white)
 ![Sass](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
